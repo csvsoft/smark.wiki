@@ -1,6 +1,12 @@
-## Check out code
- git clone <repository URL>
+## Development environment
+* Java 8 JDK
+* Maven 3
+* Scala 2.11
 
+## Check out code
+```shell
+ git clone https://github.com/csvsoft/smark.git
+```
 You will get three modules:
 * smark-core: The smark core library 
 * smark-builder: A web applicaiton to help build spark applications.
