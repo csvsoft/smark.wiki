@@ -1,7 +1,7 @@
 ## What is Smark?
 Smark is a lean framework on top of Apache spark aims to facilitate spark application development.
 
-## Why do we need smark?
+## Why do we need Smark?
 Apache spark is now a de facto big data transformation tool on Hadoop ecosystem due to its scalability, simple, powerful API and SQL support; With the spark 2.2 release, it uniforms the data access through commonly used SQL to a variety of data sources, it also introduced cost based optimizer, columnar data storage and code generation techniques to make queries fast, all of sudden, SQL become one of best features in spark applications.
 
 SQL is the language to deal with structured data, but programming SQL with spark is full of challenges: 
