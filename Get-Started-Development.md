@@ -1,9 +1,9 @@
-## Development environment
+## Development Environment
 * Java 8 JDK
 * Maven 3
 * Scala 2.11
 
-## Check out code
+## Pull Out Code
 ```shell
  git clone https://github.com/csvsoft/smark.git
 ```
@@ -20,7 +20,7 @@ cd smark-builder
 mvn compile
 ```
 
-## Create a smark application repository directory
+## Create Application Repository
 The smark application repository is a storage place that stores all smark application specifications, for now one of current implementations is file system based repository.
 Each smark application specification is defined in a xml file.
 Create a directory for smark application repository, and then copy the sample northwind specification to the location:
@@ -31,11 +31,13 @@ Change the repo location in the smark-build/src/main/resources/application.prope
 ```properties
 smarkapp.repo.dir=<yourAppRepoDir>
 ```
-## Run Smark-builder
+## Run Smark Builder
 ```
 mvn spring-boot:run
 ```
 Check browser with : http://localhost:8080/
+
+You are ready to have fun now...
 
 
 
