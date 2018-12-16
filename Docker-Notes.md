@@ -33,6 +33,8 @@ Docker container is the instances of docker images, run a image will produce a c
 Run an docker image
 ```shell
 docker run -d -p <hostPort>:<docker port> <imageName>
+      --rm   #Automatically remove the container when it exits
+
 ```
 Container commands 
 ```shell
@@ -44,6 +46,14 @@ docker container rm <hash>             # Remove specified container from this ma
 ### Volume
 There are two ways to manage the docker persistency, volume is recommended approach to manage the data.
 Volumes are stored in a part of the host filesystem which is managed by Docker (/var/lib/docker/volumes/)
+
+```shell
+docker volume create <volName>       #Create a volume with name <volName>
+docker volume inspect <volName>      #Check volume metadata
+docker volume rm <volName>           #rm volumne
+docker run -d --name <containerName> --mount source=<volName>,target=<containerPath> ngnix:latest [readonly] #Start a container with volume
+docker inspect <containerName>       #Verify the volume mounted correctly
+```
 
 
 
