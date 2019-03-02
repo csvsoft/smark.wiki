@@ -1,0 +1,1 @@
+[Please reference this page.](https://github.com/oramarker/smark/wiki/Screen-Shots)
